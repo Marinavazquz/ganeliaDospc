@@ -1,0 +1,45 @@
+name: galenia_app
+description: Sistema profesional de cobro y recibos
+
+version: 1.0.0
+
+environment:
+   sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  path: ^1.8.3
+  excel: ^4.0.6
+  path_provider: ^2.0.15
+  share_plus: ^7.2.1
+  intl: ^0.18.1
+  logger: ^2.0.2+1
+  web_socket_channel: ^3.0.3
+  http: ^1.1.0 
+  printing: ^5.12.0
+  pdf: ^3.10.4
+  open_file: ^3.3.2
+  mockito: ^5.4.4
+  build_runner: ^2.4.8
+  flutter_window_close: ^1.3.0
+  device_info_plus: ^11.0.0
+  file_picker: ^6.1.1
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.2.3
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  num2words: ^1.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logoBlanco.png
+    - assets/galiana.png
+    - assets/logoAzul.png

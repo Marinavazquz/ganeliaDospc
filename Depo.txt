@@ -1,0 +1,988 @@
+{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 0,
+    "dispensed": 0,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": true,
+    "cancelRequired": false,
+    "stopAllowed": true,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [],
+    "denominationsDispensed": [],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 0,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 200,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 1,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 400,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 800,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 4,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 1000,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 5,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 1200,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 6,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 1400,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 7,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 2400,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 7,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 3400,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 7,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 3600,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 8,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 4600,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 8,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 4800,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 9,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 5300,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 9,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 3,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 2,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 6300,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 9,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 3,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 3,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 7300,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 9,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 3,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 4,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 7300,
+    "notDispensed": 2700,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": false,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 9,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 3,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 4,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}{
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 0,
+    "operation": "idle",
+    "operationInfo": "",
+    "requested": 0,
+    "inserted": 0,
+    "dispensed": 0,
+    "notDispensed": 0,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": true,
+    "cancelAllowed": true,
+    "cancelRequired": false,
+    "stopAllowed": true,
+    "stopRequired": false,
+    "status": "running",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [],
+    "denominationsDispensed": [],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}LastTransaction: {
+  "code": 0,
+  "message": "No error",
+  "data": {
+    "id": 223,
+    "operation": "payment",
+    "operationInfo": "",
+    "requested": 10000,
+    "inserted": 20000,
+    "dispensed": 7300,
+    "notDispensed": 2700,
+    "currency": "MXN",
+    "queuePosition": 0,
+    "operationPercentage": 0,
+    "success": false,
+    "cancelAllowed": false,
+    "cancelRequired": false,
+    "stopAllowed": false,
+    "stopRequired": false,
+    "end": "normal",
+    "module": "cash",
+    "allowExternalCancel": false,
+    "allowExternalCommit": false,
+    "customDisplayMessage": "",
+    "requestedDenominations": [],
+    "denominationsInserted": [
+      {
+        "value": 20000,
+        "currency": "MXN",
+        "level": 1,
+        "type": "note",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsDispensed": [
+      {
+        "value": 200,
+        "currency": "MXN",
+        "level": 9,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 500,
+        "currency": "MXN",
+        "level": 3,
+        "type": "coin",
+        "routing": "recycle"
+      },
+      {
+        "value": 1000,
+        "currency": "MXN",
+        "level": 4,
+        "type": "coin",
+        "routing": "recycle"
+      }
+    ],
+    "denominationsTransfered": [],
+    "language": null,
+    "tipsAmount": null,
+    "tipsPercentage": null
+  }
+}
