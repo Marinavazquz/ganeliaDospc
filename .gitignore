@@ -38,6 +38,29 @@ app.*.symbols
 
 # Obfuscation related
 app.*.map.json
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+
+# Visual Studio
+.vs/
+lib/.vs/
+
+# Instaladores
+Output/
+instalador/Output/
+instalador/*.exe
+
+# Datos generados
+pendientes/
+pendientes_sync/
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
 
 # Android Studio will place build artifacts here
 /android/app/debug
